@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><script async src="https://www.googletagmanager.com/gtag/js?id=G-HR0RMR3VY3"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HR0RMR3VY3');</script><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pichao Wang — Physical AI Research at NVIDIA</title>
 <meta name="description" content="Pichao Wang leads research on foundation models for physical AI at NVIDIA. Explore his work on autonomous driving, multimodal reasoning, and computer vision.">
 <link rel="canonical" href="https://wangpichao.github.io/">
@@ -53,7 +53,7 @@ section{padding:45px 0 48px;border-bottom:1px solid #b7bebd}h2{font-size:42px;le
 @media(max-width:570px){.pub strong{font-size:15px}.pub small{font-size:12px}.thread{gap:15px 4%;padding:20px 0}.thread h3{font-size:23px}.pub svg{margin-bottom:8px}.record{grid-template-columns:74px 1fr;gap:12px 8px}.record dt{font-size:13px}.pub em{display:none}.pub .role-note{display:block}.intro{line-height:1.55}}
 @media(max-width:365px){.pub strong{font-size:14px}}
 @media(max-width:362px){nav a{font-size:11px}.tools button{font-size:12px}.title h2{font-size:25px}}
-.previous a[href*="amazon.science"],.long a[href*="amazon.science"]{white-space:nowrap}
+.previous a[href*="amazon.science"]{white-space:nowrap}
 #papers .title{margin-bottom:20px}
 .news li span{min-width:0;overflow-wrap:anywhere}
 summary::-webkit-details-marker{display:none}
@@ -100,10 +100,23 @@ summary::-webkit-details-marker{display:none}
 @media(max-width:870px){.highlights{grid-template-columns:1fr}.highlights a{flex-direction:row;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0}}
 @media(max-width:730px){.media{display:block}#books .media .channel{margin-top:26px;padding-top:20px;border-top:1px solid var(--rule)}.ident{flex-wrap:wrap}.profiles{display:flex;flex-wrap:wrap;gap:0 20px}.profiles li{border:0;padding:5px 0}}
 @media(max-width:475px){.highlights a{flex-direction:column;gap:3px}}
+.book-card{display:grid;grid-template-columns:118px minmax(0,1fr);gap:24px;align-items:start}
+.book-cover img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.book-card .book{margin-top:16px}#books .book-card .social{display:flex;flex-wrap:wrap;gap:6px 18px}.book-card .book strong{font-size:19px}
+@media(max-width:1080px){.book-card{grid-template-columns:100px minmax(0,1fr);gap:18px}.book strong{font-size:20px}}
+@media(max-width:475px){.book-card{grid-template-columns:84px minmax(0,1fr);gap:14px}.book strong{font-size:18px}}
+.tabs{display:flex;gap:4px 28px;flex-wrap:wrap;border-bottom:1px solid var(--rule);margin:0 0 24px}
+.tabs button{font:18px/1.3 var(--serif);letter-spacing:-.02em;color:var(--muted);padding:2px 0 12px;margin-bottom:-1px;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button:hover{color:var(--ink);text-decoration:none}
+.tabs [aria-selected=true]{color:var(--ink);border-color:var(--blue)}
+.tabbed>details>summary{display:none}
+.tabbed>details+details{border:0}
+.tabbed .long{min-height:200px}
+@media(max-width:730px){.tabs{flex-wrap:nowrap;overflow-x:auto;gap:22px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{font-size:16px}}
 </style></head>
 <body id="top">
 <div class="cover"><header class="page"><a href="#top" class="logo" aria-label="Pichao Wang">PW</a>
-<nav aria-label="Main"><a href="#news">News</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#honors">Honors</a><a href="#books">Books</a><a href="#bio" aria-label="Biography">Bio<span>graphy</span></a></nav>
+<nav aria-label="Main"><a href="#news">News</a><a href="#honors">Honors</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#books">Books</a><a href="#bio" aria-label="Biography">Bio<span>graphy</span></a></nav>
 <a href="mailto:pichaowang@gmail.com" class="email">Contact ↗</a></header>
 <div class="page hero">
 <div class="opening"><div class="identity"><h1>Pichao Wang</h1>
@@ -179,6 +192,12 @@ summary::-webkit-details-marker{display:none}
 <li><time datetime="2021-06">Jun 2021</time><b>IJCV</b><span>Our paper on video object detection was accepted.</span></li>
 <li><time datetime="2021-06">Jun 2021</time><b>IEEE TCSVT</b><span>Our paper on video object detection was accepted.</span></li>
 </ol></section>
+<section id="honors"><div class="title"><h2>Honors</h2><a href="#awards">All honors ↓</a></div>
+<div class="highlights">
+<a href="https://cvpr2022.thecvf.com/cvpr-2022-paper-awards"><strong>Best Student Paper Award ↗</strong><span>CVPR 2022 · EPro-PnP</span></a>
+<a href="https://www.aminer.cn/ai2000/search_rank?id=562c81d345cedb3398c44362"><strong>Most Influential Scholar ↗</strong><span>AMiner · AI 2000</span></a>
+<a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/8"><strong>World’s Top 0.5% Scientist ↗</strong><span>Stanford / Elsevier citation data</span></a>
+</div></section>
 <section id="research"><div class="title"><h2>Selected research</h2><a href="#papers">Browse papers ↓</a></div>
 <div class="threads">
 <div class="thread" id="physical-ai"><div><h3>Physical AI</h3>
@@ -301,35 +320,29 @@ summary::-webkit-details-marker{display:none}
 <button id="more" aria-controls="entries" hidden></button>
 </section>
 
-<section id="honors"><div class="title"><h2>Honors</h2><a href="#awards">All honors ↓</a></div>
-<div class="highlights">
-<a href="https://cvpr2022.thecvf.com/cvpr-2022-paper-awards"><strong>Best Student Paper Award ↗</strong><span>CVPR 2022 · EPro-PnP</span></a>
-<a href="https://www.aminer.cn/ai2000/search_rank?id=562c81d345cedb3398c44362"><strong>Most Influential Scholar ↗</strong><span>AMiner · AI 2000</span></a>
-<a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/8"><strong>World’s Top 0.5% Scientist ↗</strong><span>Stanford / Elsevier citation data</span></a>
-</div></section>
 <section id="books"><div class="title"><h2>Books &amp; videos</h2></div>
 <div class="media">
-<div><h3>Book</h3><p>I write about how engineers build and evaluate language models, multimodal systems, and computer vision applications.</p>
+<div><h3>Book</h3><div class="book-card"><a class="book-cover" href="https://item.jd.com/14746627.html" tabindex="-1" aria-hidden="true"><img src="images/book-cover.jpg" width="379" height="520" alt="" loading="lazy" decoding="async"></a><div><p>I write about how engineers build and evaluate language models, multimodal systems, and computer vision applications.</p>
 <a class="book" href="https://item.jd.com/14746627.html"><strong lang="zh">《AI大模型面试内参（上、下册）》</strong><small lang="zh">中国水利水电出版社 · 2026</small></a>
-<div class="social"><a href="https://item.jd.com/14746627.html">Buy on <span lang="zh">京东</span> JD.com ↗</a><a href="https://www.mudtechai.com/">Official book site ↗</a><a href="https://www.amazon.com/author/wangpichao">Amazon author page ↗</a></div></div>
+<div class="social"><a href="https://item.jd.com/14746627.html">Buy on <span lang="zh">京东</span> JD.com ↗</a><a href="https://www.mudtechai.com/">Official book site ↗</a><a href="https://www.amazon.com/author/wangpichao">Amazon author page ↗</a></div></div></div></div>
 <div class="channel"><h3>Videos</h3><p>I explain AI in Chinese-language videos as <strong lang="zh">美国的牛粪博士</strong>, on Bilibili, Xiaohongshu (RedNote), and WeChat Channels.</p>
 <div class="social"><a href="https://space.bilibili.com/3493146044402114">Bilibili ↗</a><span><span lang="zh">小红书 · 视频号</span>: search <span lang="zh">“美国的牛粪博士”</span></span></div></div>
 </div></section>
 <section id="about"><div class="ident"><div><h2>Pichao Wang, PhD</h2><a href="mailto:pichaowang@gmail.com">pichaowang@gmail.com</a></div>
 <ul class="profiles"><li><a href="https://scholar.google.com/citations?user=QozdnnoAAAAJ&hl=en">Google Scholar ↗</a></li><li><a href="https://www.linkedin.com/in/pichao-wang-494773109/">LinkedIn ↗</a></li><li><a href="https://github.com/tokensmart-llc">GitHub (TokSuan) ↗</a></li><li><a href="https://www.researchgate.net/profile/Pichao-Wang">ResearchGate ↗</a></li><li><a href="https://space.bilibili.com/3493146044402114">Bilibili ↗</a></li><li><span lang="zh">小红书 · 视频号：美国的牛粪博士</span></li></ul></div>
-<div class="archive"><details id="bio" open><summary>Biography</summary><div class="long">
+<div class="archive"><details id="bio" data-tab="Biography" open><summary>Biography</summary><div class="long">
 <p>I study how machines interpret what they see and hear, and how they use that information to act. At NVIDIA, I lead research on foundation models for physical AI. My interests span computer vision, language modeling, and reinforcement learning.</p>
 <p>As a Senior Applied Scientist at Amazon AGI and Prime Video, I contributed to <a href="https://www.amazon.science/publications/the-amazon-nova-family-of-models-technical-report-and-model-card">Amazon Nova</a> and led projects in code generation, multimodal retrieval, machine translation, and speech translation.</p>
 <p>Earlier, I held senior and staff engineering roles at Alibaba’s DAMO Academy, where I worked on efficient vision transformers, visual representation learning, and 3D perception. I earned my PhD in computer science at the University of Wollongong, where I studied human action recognition in RGB-D video.</p>
 <p>I have written or coauthored more than 120 research papers. Our work on <a href="https://arxiv.org/abs/2203.13254">EPro-PnP</a> received the <a href="https://cvpr2022.thecvf.com/cvpr-2022-paper-awards">CVPR 2022 Best Student Paper Award</a>.</p>
 </div></details>
-<details id="education"><summary>Education</summary><div class="long">
+<details id="education" data-tab="Education"><summary>Education</summary><div class="long">
 <dl class="record"><dt>2017</dt><dd><strong>PhD in Computer Science</strong><br><a href="https://www.uow.edu.au/">University of Wollongong</a> · Advised by <a href="https://sites.google.com/view/wanqingli/home-news">Wanqing Li</a> and <a href="https://documents.uow.edu.au/~philipo/">Philip Ogunbona</a></dd>
 <dt>2013</dt><dd><strong>ME in Information and Communication Engineering</strong><br><a href="https://www.tju.edu.cn/english/">Tianjin University</a> · Advised by <a href="http://seea.tju.edu.cn/info/1122/2098.htm">Yonghong Hou</a></dd>
 <dt>2010</dt><dd><strong>BE in Network Engineering</strong><br><a href="http://english.ncu.edu.cn/">Nanchang University</a></dd></dl>
 </div></details>
-<details id="awards"><summary>Awards &amp; honors</summary><div class="long"><dl class="record"><dt>Apr 2024</dt><dd>Tony Stark Award, Amazon Prime Video</dd><dt>Oct 2023</dt><dd>World’s Top 1% Scientist</dd><dt>Jun 2022</dt><dd><a href="https://cvpr2022.thecvf.com/cvpr-2022-paper-awards">Best Student Paper Award</a>, CVPR 2022 · EPro-PnP</dd><dt>Jan 2022</dt><dd>AI 2000 Most Influential Scholar, AMiner · <a href="https://github.com/wangpichao/wangpichao.github.io/blob/main/images/miner.png">certificate</a></dd><dt>Oct 2021</dt><dd>World’s Top 2% Scientist</dd><dt>Jun 2020</dt><dd>Second Prize, Multiple Object Tracking and Segmentation, CVPR 2020</dd><dt>May 2018</dt><dd>EIS Faculty Postgraduate Thesis Award, University of Wollongong</dd><dt>Aug 2017</dt><dd>Second Prize, ICCV 2017 Action, Gesture, and Emotion Recognition Workshop and Competitions · Large-Scale Multimodal Gesture Recognition and Real vs. Fake Expressed Emotions</dd><dt>Apr 2017</dt><dd>First Prize, Large-Scale 3D Human Activity Analysis Challenge in Depth Video, ICME 2017</dd><dt>Dec 2016</dt><dd>Second Prize, Joint Contest on Multimedia Challenges Beyond Visual Analysis, ICPR 2016</dd><dt>Dec 2016</dt><dd>Third Prize, Joint Contest on Multimedia Challenges Beyond Visual Analysis, ICPR 2016</dd><dt>Jan 2013</dt><dd>Excellent Postgraduate Award</dd><dt>Dec 2011</dt><dd>Excellent Prize, National Campus CUDA Programming Contest · <a href="https://sites.google.com/site/pichaossites/resources/img051.jpg?attredirects=0&amp;d=1">certificate</a></dd></dl></div></details>
-<details><summary>Academic service</summary><div class="long"><h3 id="area-chair">Area chair</h3><dl class="record"><dt>ICCV</dt><dd>2027 · IEEE/CVF International Conference on Computer Vision</dd><dt>ICME</dt><dd>2021, 2022 · Multimedia Analysis and Understanding, IEEE International Conference on Multimedia and Expo</dd></dl><h3 id="editorial-roles">Editorial appointments</h3><dl class="record"><dt>2019–2024</dt><dd>Associate Editor, <i>Computer Engineering</i> (计算机工程)</dd><dt>2022–2024</dt><dd>Editorial Board of Young Scientists, <i>Journal of Computer Science and Technology</i> (July 2022 – June 2024)</dd></dl><h3 id="conference-technical-program-committee-member">Conference program committees</h3><dl class="record"><dt>CVPR</dt><dd>2018–2024</dd><dt>ICCV</dt><dd>2017, 2019, 2021, 2023</dd><dt>ECCV</dt><dd>2020, 2022, 2024</dd><dt>NeurIPS</dt><dd>2020–2023</dd><dt>ICLR</dt><dd>2022–2024</dd><dt>ICML</dt><dd>2021, 2022</dd><dt>AAAI</dt><dd>2019–2022</dd><dt>IJCAI</dt><dd>2018–2021</dd><dt>ICME</dt><dd>2018–2022</dd><dt>ACCV</dt><dd>2018, 2020</dd><dt>WACV</dt><dd>2019–2021</dd></dl><h3 id="selected-invited-journal-reviewer">Journal reviewing</h3><ul><li>IEEE Transactions on Pattern Analysis and Machine Intelligence</li>
+<details id="awards" data-tab="Awards"><summary>Awards &amp; honors</summary><div class="long"><dl class="record"><dt>Apr 2024</dt><dd>Tony Stark Award, Amazon Prime Video</dd><dt>Oct 2023</dt><dd>World’s Top 1% Scientist</dd><dt>Jun 2022</dt><dd><a href="https://cvpr2022.thecvf.com/cvpr-2022-paper-awards">Best Student Paper Award</a>, CVPR 2022 · EPro-PnP</dd><dt>Jan 2022</dt><dd>AI 2000 Most Influential Scholar, AMiner · <a href="https://github.com/wangpichao/wangpichao.github.io/blob/main/images/miner.png">certificate</a></dd><dt>Oct 2021</dt><dd>World’s Top 2% Scientist</dd><dt>Jun 2020</dt><dd>Second Prize, Multiple Object Tracking and Segmentation, CVPR 2020</dd><dt>May 2018</dt><dd>EIS Faculty Postgraduate Thesis Award, University of Wollongong</dd><dt>Aug 2017</dt><dd>Second Prize, ICCV 2017 Action, Gesture, and Emotion Recognition Workshop and Competitions · Large-Scale Multimodal Gesture Recognition and Real vs. Fake Expressed Emotions</dd><dt>Apr 2017</dt><dd>First Prize, Large-Scale 3D Human Activity Analysis Challenge in Depth Video, ICME 2017</dd><dt>Dec 2016</dt><dd>Second Prize, Joint Contest on Multimedia Challenges Beyond Visual Analysis, ICPR 2016</dd><dt>Dec 2016</dt><dd>Third Prize, Joint Contest on Multimedia Challenges Beyond Visual Analysis, ICPR 2016</dd><dt>Jan 2013</dt><dd>Excellent Postgraduate Award</dd><dt>Dec 2011</dt><dd>Excellent Prize, National Campus CUDA Programming Contest · <a href="https://sites.google.com/site/pichaossites/resources/img051.jpg?attredirects=0&amp;d=1">certificate</a></dd></dl></div></details>
+<details id="service" data-tab="Service"><summary>Academic service</summary><div class="long"><h3 id="area-chair">Area chair</h3><dl class="record"><dt>ICCV</dt><dd>2027 · IEEE/CVF International Conference on Computer Vision</dd><dt>ICME</dt><dd>2021, 2022 · Multimedia Analysis and Understanding, IEEE International Conference on Multimedia and Expo</dd></dl><h3 id="editorial-roles">Editorial appointments</h3><dl class="record"><dt>2019–2024</dt><dd>Associate Editor, <i>Computer Engineering</i> (计算机工程)</dd><dt>2022–2024</dt><dd>Editorial Board of Young Scientists, <i>Journal of Computer Science and Technology</i> (July 2022 – June 2024)</dd></dl><h3 id="conference-technical-program-committee-member">Conference program committees</h3><dl class="record"><dt>CVPR</dt><dd>2018–2024</dd><dt>ICCV</dt><dd>2017, 2019, 2021, 2023</dd><dt>ECCV</dt><dd>2020, 2022, 2024</dd><dt>NeurIPS</dt><dd>2020–2023</dd><dt>ICLR</dt><dd>2022–2024</dd><dt>ICML</dt><dd>2021, 2022</dd><dt>AAAI</dt><dd>2019–2022</dd><dt>IJCAI</dt><dd>2018–2021</dd><dt>ICME</dt><dd>2018–2022</dd><dt>ACCV</dt><dd>2018, 2020</dd><dt>WACV</dt><dd>2019–2021</dd></dl><h3 id="selected-invited-journal-reviewer">Journal reviewing</h3><ul><li>IEEE Transactions on Pattern Analysis and Machine Intelligence</li>
 <li>IEEE Transactions on Image Processing</li>
 <li>IEEE Transactions on Circuits and Systems for Video Technology</li>
 <li>IEEE Transactions on Cybernetics</li>
@@ -340,8 +353,8 @@ summary::-webkit-details-marker{display:none}
 <li>ACM Transactions on Interactive Intelligent Systems</li>
 <li>ACM Transactions on Multimedia Computing, Communications, and Applications</li>
 </ul></div></details>
-<details><summary>Technical reports &amp; dissertation</summary><div class="long"><h3 id="large-model-reports">Technical report</h3><p><a href="https://www.amazon.science/publications/the-amazon-nova-family-of-models-technical-report-and-model-card">The Amazon Nova Family of Models: Technical Report and Model Card</a><br>Amazon · Contributor</p><h3 id="phd-dissertation">Doctoral dissertation</h3><p><a href="http://ro.uow.edu.au/theses1/112/">Action Recognition from RGB-D Data</a><br>University of Wollongong, 2017 · EIS Faculty Postgraduate Thesis Award</p></div></details>
-<details><summary>Datasets</summary><div class="long"><h3><a href="https://github.com/ENDLICHERE/FT-HID">FT-HID ↗</a></h3><p>First- and third-person views of 109 people performing 30 everyday interactions. A wearable camera and three fixed cameras captured over 38,000 RGB samples, over 38,000 depth samples, and approximately 20,000 skeleton sequences.</p><p class="cite">If you use this dataset, please cite Zihui Guo, Yonghong Hou, Pichao Wang, Zhimin Gao, Mingliang Xu, and Wanqing Li. “FT-HID: A Large Scale RGB-D Dataset for First and Third Person Human Interaction Analysis.” <i>Neural Computing and Applications</i>, 2022.</p><p><a href="https://arxiv.org/pdf/2209.10155.pdf">Paper ↗</a> &nbsp; <a href="https://github.com/ENDLICHERE/FT-HID">Code ↗</a></p><h3><a href="https://uowmailedu-my.sharepoint.com/personal/wanqing_uow_edu_au/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fwanqing%5Fuow%5Fedu%5Fau%2FDocuments%2FResearchDatasets%2FUOWOnlineAction3D">UOW Online Action3D ↗</a></h3><p>Twenty participants performed 20 actions from MSR Action3D across four environments. A Kinect v2 recorded skeleton sequences at about 20 frames per second. The training set contains three to five repetitions per action. For online evaluation, participants performed all 20 actions continuously in random order.</p><p class="cite">If you use this dataset, please cite Chang Tang, Wanqing Li, Pichao Wang, and Lizhe Wang. “Online Human Action Recognition Based on Incremental Learning of Weighted Covariance Descriptors.” <i>Information Sciences</i> 467, 219–237, 2018.</p><p><a href="https://www.researchgate.net/publication/326788254_Online_Human_Action_Recognition_Based_on_Incremental_Learning_of_Weighted_Covariance_Descriptors">Paper ↗</a> &nbsp; <a href="https://1drv.ms/u/s!AtC_QqTZiFdKbDIpUNbMdaIkF_8?e=fkWaq0">Code ↗</a></p></div></details></div></section>
+<details id="reports" data-tab="Reports"><summary>Technical reports &amp; dissertation</summary><div class="long"><h3 id="large-model-reports">Technical report</h3><p><a href="https://www.amazon.science/publications/the-amazon-nova-family-of-models-technical-report-and-model-card">The Amazon Nova Family of Models: Technical Report and Model Card</a><br>Amazon · Contributor</p><h3 id="phd-dissertation">Doctoral dissertation</h3><p><a href="http://ro.uow.edu.au/theses1/112/">Action Recognition from RGB-D Data</a><br>University of Wollongong, 2017 · EIS Faculty Postgraduate Thesis Award</p></div></details>
+<details id="datasets" data-tab="Datasets"><summary>Datasets</summary><div class="long"><h3><a href="https://github.com/ENDLICHERE/FT-HID">FT-HID ↗</a></h3><p>First- and third-person views of 109 people performing 30 everyday interactions. A wearable camera and three fixed cameras captured over 38,000 RGB samples, over 38,000 depth samples, and approximately 20,000 skeleton sequences.</p><p class="cite">If you use this dataset, please cite Zihui Guo, Yonghong Hou, Pichao Wang, Zhimin Gao, Mingliang Xu, and Wanqing Li. “FT-HID: A Large Scale RGB-D Dataset for First and Third Person Human Interaction Analysis.” <i>Neural Computing and Applications</i>, 2022.</p><p><a href="https://arxiv.org/pdf/2209.10155.pdf">Paper ↗</a> &nbsp; <a href="https://github.com/ENDLICHERE/FT-HID">Code ↗</a></p><h3><a href="https://uowmailedu-my.sharepoint.com/personal/wanqing_uow_edu_au/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fwanqing%5Fuow%5Fedu%5Fau%2FDocuments%2FResearchDatasets%2FUOWOnlineAction3D">UOW Online Action3D ↗</a></h3><p>Twenty participants performed 20 actions from MSR Action3D across four environments. A Kinect v2 recorded skeleton sequences at about 20 frames per second. The training set contains three to five repetitions per action. For online evaluation, participants performed all 20 actions continuously in random order.</p><p class="cite">If you use this dataset, please cite Chang Tang, Wanqing Li, Pichao Wang, and Lizhe Wang. “Online Human Action Recognition Based on Incremental Learning of Weighted Covariance Descriptors.” <i>Information Sciences</i> 467, 219–237, 2018.</p><p><a href="https://www.researchgate.net/publication/326788254_Online_Human_Action_Recognition_Based_on_Incremental_Learning_of_Weighted_Covariance_Descriptors">Paper ↗</a> &nbsp; <a href="https://1drv.ms/u/s!AtC_QqTZiFdKbDIpUNbMdaIkF_8?e=fkWaq0">Code ↗</a></p></div></details></div></section>
 <footer><span>© Pichao Wang</span><a href="#top">Back to top ↑</a></footer>
 </main>
 <script>
@@ -360,6 +373,44 @@ document.querySelectorAll('a[href="#bio"], a[href="#awards"]').forEach(link => {
   link.addEventListener('click', () => { byId(link.hash.slice(1)).open = true; });
 });
 revealSection();
+
+const archive = document.querySelector('.archive');
+const panels = [...archive.querySelectorAll(':scope > details')];
+const tabList = document.createElement('div');
+tabList.className = 'tabs';
+tabList.setAttribute('role', 'tablist');
+tabList.setAttribute('aria-label', 'About');
+const tabs = panels.map(panel => {
+  const tab = document.createElement('button');
+  tab.type = 'button';
+  tab.setAttribute('role', 'tab');
+  tab.setAttribute('aria-controls', panel.id);
+  tab.textContent = panel.dataset.tab;
+  tab.addEventListener('click', () => { panel.open = true; });
+  tabList.append(tab);
+  return tab;
+});
+function showPanel(active) {
+  panels.forEach((panel, i) => {
+    if (panel !== active) panel.open = false;
+    tabs[i].setAttribute('aria-selected', String(panel === active));
+    tabs[i].tabIndex = panel === active ? 0 : -1;
+  });
+}
+panels.forEach(panel => panel.addEventListener('toggle', () => {
+  if (panel.open) showPanel(panel);
+  else if (!panels.some(p => p.open)) panel.open = true;
+}));
+tabList.addEventListener('keydown', event => {
+  const step = {ArrowRight: 1, ArrowLeft: -1}[event.key];
+  if (!step) return;
+  const i = (tabs.indexOf(document.activeElement) + step + tabs.length) % tabs.length;
+  tabs[i].click();
+  tabs[i].focus();
+});
+archive.prepend(tabList);
+archive.classList.add('tabbed');
+showPanel(panels.find(p => p.open) || panels[0]);
 
 const news = byId('items');
 const toggle = byId('toggle');
