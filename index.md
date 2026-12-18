@@ -30,65 +30,64 @@ Email: pichaowang@gmail.com   [Google Scholar](https://scholar.google.com/citati
 ## Recent News
 
 1. [2026-12] **ICCV 2027** — I will serve as an Area Chair.
-2. [2026-12] **arXiv** — We released Clutch, a preprint on when chain-of-thought reasoning improves driving decisions.
-3. [2026-10] **IJCV** — Our survey on human pose estimation, tracking, and action recognition was accepted.
-4. [2026-09] **NeurIPS 2026** — Our paper on camera planning in dynamic 3D story worlds (Look-Before-Move) was accepted.
-5. [2026-08] **Findings of EMNLP 2026** — Our paper on long-tail driving affordance prediction (CoLT-Drive) was accepted.
-6. [2026-08] **Findings of EMNLP 2026** — Our survey on action-grounded reasoning in autonomous driving (Beyond Textual Chain-of-Thought) was accepted.
-7. [2026-06] **Book publication** — My book 《AI大模型面试内参》 was published by 中国水利水电出版社.
-8. [2026-06] **IEEE TIP** — Our paper on style-aware test-time adaptation was accepted.
-9. [2026-06] **IEEE TKDE** — Our paper on cognitive diagnosis (TypiCD) was accepted.
-10. [2026-06] **IROS 2026** — Our paper on command-aligned autonomous driving (Latent-Centroid Steering) was accepted.
-11. [2026-03] **IJCNN 2026** — Our paper on batch active learning with reinforcement learning was accepted.
-12. [2026-01] **ICLR 2026** — Our paper on visual generation was accepted.
-13. [2026-01] **EACL 2026** — Our paper on audio language models was accepted.
-14. [2025-09] **NeurIPS 2025** — Our paper on efficient diffusion transformers was accepted.
-15. [2025-09] **IEEE TPAMI** — Our paper on video pose transformers was accepted.
-16. [2025-06] **ICCV 2025** — Our paper on autoregressive image editing was accepted.
-17. [2025-05] **Interspeech 2025** — Our paper on text-to-speech diffusion models was accepted.
-18. [2025-05] **ACL 2025** — Our paper on preference optimization was accepted.
-19. [2025-01] **ICLR 2025** — Our paper on text-to-video retrieval was accepted.
-20. [2024-12] **ICASSP 2025** — Our paper on target speech extraction was accepted.
-21. [2024-12] **ICASSP 2025** — Our paper on speech representations was accepted.
-22. [2024-12] **Amazon Nova** — I contributed to the newly announced Amazon Nova family of models.
-23. [2024-09] **NeurIPS 2024** — Our paper on text-to-video generation was accepted.
-24. [2024-09] **NeurIPS 2024** — Our paper on diffusion-based text-to-video retrieval was accepted.
-25. [2024-09] **NeurIPS 2024** — Our paper on multimodal large language models for video segmentation was accepted.
-26. [2024-07] **ACM MM 2024** — Our paper on interpretable image recognition was accepted.
-27. [2024-07] **ACM MM 2024** — Our paper on camouflaged instance segmentation was accepted.
-28. [2024-02] **CVPR 2024** — Our paper on text-to-video retrieval was accepted.
-29. [2024-02] **CVPR 2024** — Our paper on 3D pose estimation was accepted.
-30. [2024-01] **IEEE TPAMI** — Our invited paper was accepted.
-31. [2024-01] **ESWA** — Our paper on action recognition was accepted.
-32. [2023-09] **IJCV** — Our paper on fine-tuning large models was accepted.
-33. [2023-07] **ACM MM 2023** — Our paper on RGB-D action recognition was accepted.
-34. [2023-07] **ICCV 2023** — Our paper on vision transformers was accepted.
-35. [2023-07] **ICCV 2023** — Our paper on text-to-video retrieval was accepted.
-36. [2023-05] **IJCV** — Our paper on vision transformers was accepted.
-37. [2023-04] **IEEE TPAMI** — Our paper on RGB-D action recognition was accepted.
-38. [2023-04] **Pattern Recognition** — Our paper on 3D pose estimation was accepted.
-39. [2023-02] **CVPR 2023** — Our paper on efficient vision transformers was accepted.
-40. [2023-02] **CVPR 2023** — Our paper on long-form video understanding was accepted.
-41. [2023-02] **CVPR 2023** — Our paper on 3D pose estimation was accepted.
-42. [2022-12] **IEEE Finland SP/CAS** — Our 2021 IEEE TIP paper won the Best Paper Award.
-43. [2022-11] **AAAI 2023** — Our paper on semantic segmentation was accepted.
-44. [2022-11] **AAAI 2023** — Our paper on neural style transfer was accepted.
-45. [2022-09] **ACCV 2022** — Our paper on skeleton action recognition was accepted.
-46. [2022-09] **NeurIPS 2022** — Our paper on vision transformer compression was accepted.
-47. [2022-07] **ECCV 2022** — Our paper on vision transformers was accepted.
-48. [2022-07] **ECCV 2022** — Our paper on unsupervised semantic segmentation was accepted.
-49. [2022-06] **CVPR 2022** — Our paper won the Best Student Paper Award.
-50. [2022-03] **CVPR 2022** — Our paper on 3D human pose estimation was accepted.
-51. [2022-03] **CVPR 2022** — Our paper on 3D object detection was accepted.
-52. [2022-03] **CVPR 2022** — Our paper on RGB-D motion recognition was accepted.
-53. [2022-01] **ICASSP 2022** — Our paper on knowledge distillation was accepted.
-54. [2022-01] **ICLR 2022** — Our paper on unsupervised domain adaptation was accepted.
-55. [2021-12] **IEEE TMM** — Our paper on pose estimation was accepted.
-56. [2021-12] **AAAI 2022** — Our paper on vision transformer training was accepted.
-57. [2021-07] **ICCV 2021** — Our paper on object re-identification was accepted.
-58. [2021-07] **ICCV 2021** — Our paper on zero-shot neural architecture search was accepted.
-59. [2021-06] **IJCV** — Our paper on video object detection was accepted.
-60. [2021-06] **IEEE TCSVT** — Our paper on video object detection was accepted.
+2. [2026-10] **IJCV** — Our survey on human pose estimation, tracking, and action recognition was accepted.
+3. [2026-09] **NeurIPS 2026** — Our paper on camera planning in dynamic 3D story worlds (Look-Before-Move) was accepted.
+4. [2026-08] **Findings of EMNLP 2026** — Our paper on long-tail driving affordance prediction (CoLT-Drive) was accepted.
+5. [2026-08] **Findings of EMNLP 2026** — Our survey on action-grounded reasoning in autonomous driving (Beyond Textual Chain-of-Thought) was accepted.
+6. [2026-06] **Book publication** — My book 《AI大模型面试内参》 was published by 中国水利水电出版社.
+7. [2026-06] **IEEE TIP** — Our paper on style-aware test-time adaptation was accepted.
+8. [2026-06] **IEEE TKDE** — Our paper on cognitive diagnosis (TypiCD) was accepted.
+9. [2026-06] **IROS 2026** — Our paper on command-aligned autonomous driving (Latent-Centroid Steering) was accepted.
+10. [2026-03] **IJCNN 2026** — Our paper on batch active learning with reinforcement learning was accepted.
+11. [2026-01] **ICLR 2026** — Our paper on visual generation was accepted.
+12. [2026-01] **EACL 2026** — Our paper on audio language models was accepted.
+13. [2025-09] **NeurIPS 2025** — Our paper on efficient diffusion transformers was accepted.
+14. [2025-09] **IEEE TPAMI** — Our paper on video pose transformers was accepted.
+15. [2025-06] **ICCV 2025** — Our paper on autoregressive image editing was accepted.
+16. [2025-05] **Interspeech 2025** — Our paper on text-to-speech diffusion models was accepted.
+17. [2025-05] **ACL 2025** — Our paper on preference optimization was accepted.
+18. [2025-01] **ICLR 2025** — Our paper on text-to-video retrieval was accepted.
+19. [2024-12] **ICASSP 2025** — Our paper on target speech extraction was accepted.
+20. [2024-12] **ICASSP 2025** — Our paper on speech representations was accepted.
+21. [2024-12] **Amazon Nova** — I contributed to the newly announced Amazon Nova family of models.
+22. [2024-09] **NeurIPS 2024** — Our paper on text-to-video generation was accepted.
+23. [2024-09] **NeurIPS 2024** — Our paper on diffusion-based text-to-video retrieval was accepted.
+24. [2024-09] **NeurIPS 2024** — Our paper on multimodal large language models for video segmentation was accepted.
+25. [2024-07] **ACM MM 2024** — Our paper on interpretable image recognition was accepted.
+26. [2024-07] **ACM MM 2024** — Our paper on camouflaged instance segmentation was accepted.
+27. [2024-02] **CVPR 2024** — Our paper on text-to-video retrieval was accepted.
+28. [2024-02] **CVPR 2024** — Our paper on 3D pose estimation was accepted.
+29. [2024-01] **IEEE TPAMI** — Our invited paper was accepted.
+30. [2024-01] **ESWA** — Our paper on action recognition was accepted.
+31. [2023-09] **IJCV** — Our paper on fine-tuning large models was accepted.
+32. [2023-07] **ACM MM 2023** — Our paper on RGB-D action recognition was accepted.
+33. [2023-07] **ICCV 2023** — Our paper on vision transformers was accepted.
+34. [2023-07] **ICCV 2023** — Our paper on text-to-video retrieval was accepted.
+35. [2023-05] **IJCV** — Our paper on vision transformers was accepted.
+36. [2023-04] **IEEE TPAMI** — Our paper on RGB-D action recognition was accepted.
+37. [2023-04] **Pattern Recognition** — Our paper on 3D pose estimation was accepted.
+38. [2023-02] **CVPR 2023** — Our paper on efficient vision transformers was accepted.
+39. [2023-02] **CVPR 2023** — Our paper on long-form video understanding was accepted.
+40. [2023-02] **CVPR 2023** — Our paper on 3D pose estimation was accepted.
+41. [2022-12] **IEEE Finland SP/CAS** — Our 2021 IEEE TIP paper won the Best Paper Award.
+42. [2022-11] **AAAI 2023** — Our paper on semantic segmentation was accepted.
+43. [2022-11] **AAAI 2023** — Our paper on neural style transfer was accepted.
+44. [2022-09] **ACCV 2022** — Our paper on skeleton action recognition was accepted.
+45. [2022-09] **NeurIPS 2022** — Our paper on vision transformer compression was accepted.
+46. [2022-07] **ECCV 2022** — Our paper on vision transformers was accepted.
+47. [2022-07] **ECCV 2022** — Our paper on unsupervised semantic segmentation was accepted.
+48. [2022-06] **CVPR 2022** — Our paper won the Best Student Paper Award.
+49. [2022-03] **CVPR 2022** — Our paper on 3D human pose estimation was accepted.
+50. [2022-03] **CVPR 2022** — Our paper on 3D object detection was accepted.
+51. [2022-03] **CVPR 2022** — Our paper on RGB-D motion recognition was accepted.
+52. [2022-01] **ICASSP 2022** — Our paper on knowledge distillation was accepted.
+53. [2022-01] **ICLR 2022** — Our paper on unsupervised domain adaptation was accepted.
+54. [2021-12] **IEEE TMM** — Our paper on pose estimation was accepted.
+55. [2021-12] **AAAI 2022** — Our paper on vision transformer training was accepted.
+56. [2021-07] **ICCV 2021** — Our paper on object re-identification was accepted.
+57. [2021-07] **ICCV 2021** — Our paper on zero-shot neural architecture search was accepted.
+58. [2021-06] **IJCV** — Our paper on video object detection was accepted.
+59. [2021-06] **IEEE TCSVT** — Our paper on video object detection was accepted.
 
 ---
 ## Biography
