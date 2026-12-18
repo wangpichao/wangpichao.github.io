@@ -1,3 +1,9 @@
+---
+published: false
+---
+
+<!-- Previous homepage, retained for reference. Edit index.html for the live site. -->
+
 <style>
 .wrapper {
     max-width: 2000px;
